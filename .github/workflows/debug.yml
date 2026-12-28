@@ -41,4 +41,3 @@ jobs:
         uses: plank-bbbl/actions-debug@v1
         with:
           enabled: "true"
-          limit-access-to-actor: "false"  # TEMP verify tmate starts; actor has no GitHub SSH key
